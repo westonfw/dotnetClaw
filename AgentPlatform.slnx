@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="AgentPlatform.Agents/AgentPlatform.Agents.csproj" />
+  <Project Path="AgentPlatform.Channels/AgentPlatform.Channels.csproj" />
+  <Project Path="AgentPlatform.Core/AgentPlatform.Core.csproj" />
+  <Project Path="AgentPlatform.Gateway/AgentPlatform.Gateway.csproj" />
+  <Project Path="AgentPlatform.Tests/AgentPlatform.Tests.csproj" />
+  <Project Path="AgentPlatform.Tools/AgentPlatform.Tools.csproj" />
+</Solution>

@@ -1,0 +1,16 @@
+{
+  "name": "@agent-platform/cli",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "node -e \"console.log(\\\"No CLI tests yet\\\")\"",
+    "lint": "tsc -p tsconfig.json --noEmit"
+  },
+  "dependencies": {
+    "@agent-platform/sdk": "file:../sdk"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

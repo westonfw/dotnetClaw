@@ -1,0 +1,6 @@
+@AgentPlatform.Gateway_HostAddress = http://localhost:5080
+
+GET {{AgentPlatform.Gateway_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
